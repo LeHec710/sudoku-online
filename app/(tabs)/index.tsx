@@ -1,5 +1,5 @@
 import React from 'react';
-import { ScrollView, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 import { GameOrchestrator } from '@/components/GameOrchestrator';
 import { ThemedView } from '@/components/themed-view';

@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Alert } from 'react-native';
-import { SudokuBoard } from './SudokuBoard';
 import { CellUpdate, MESSAGE_TYPES, Player, webSocketService } from '../services/socketService';
 import { SudokuGenerator, SudokuGrid } from '../utils/sudoku';
+import { SudokuBoard } from './SudokuBoard';
 
 interface MultiplayerSudokuGameProps {
   roomData: {
